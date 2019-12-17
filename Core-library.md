@@ -1,0 +1,1 @@
+The [modulo_core](https://github.com/epfl-lasa/modulo/tree/master/source/packages/modulo_core) package is based on ROS2 and define the communication protocol between modules. It also define the base class that modules should inherit from depending on their type.
